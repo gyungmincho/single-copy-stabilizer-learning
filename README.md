@@ -1,12 +1,12 @@
-# Random-instance stabilizer-learning simulation
-
 This repository contains a compact serial implementation of the random-instance simulation used to study stabilizer-learning recovery with block-Clifford measurement bases.
 
-For each trial, the code samples an isotropic target subspace \(S \subset \mathbb F_2^{2n}\) with dimension \(n-t\), samples measurement subspaces distributed as \(C_i^\dagger(\mathcal Z)\) for \(\mathcal C_k=\mathrm{Cl}(k)^{\otimes n/k}\), accumulates
-\[
-S_i = S \cap C_i^\dagger(\mathcal Z),
-\]
-and records the smallest \(m\) such that \(\sum_{i=1}^m S_i=S\).
+For each trial, the code samples an isotropic target subspace $S \subset \mathbb{F}_2^{2n}$ with dimension $n-t$, samples measurement subspaces distributed as $C_i^\dagger(\mathcal{Z})$ for $\mathcal{C}_k=\mathrm{Cl}(k)^{\otimes n/k}$, accumulates
+
+$$
+S_i = S \cap C_i^\dagger(\mathcal{Z}),
+$$
+
+and records the smallest $m$ such that $\sum_{i=1}^m S_i=S$.
 
 The default parameters use a small demonstration size `n=20`. The large-scale simulations used to generate the paper figures were parallelized with Ray; this release uses a standard serial loop for transparency and ease of execution.
 
