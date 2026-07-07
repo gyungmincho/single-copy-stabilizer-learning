@@ -1,0 +1,1 @@
+Code for the random-instance stabilizer-learning simulations is available at [GitHub URL]. The repository provides a serial Python implementation with default demonstration parameters n=20; the large-scale simulations used to generate the paper figures were parallelized with the Ray package.
